@@ -6,7 +6,7 @@ function Marquee() {
       <div className='text border-t-2 border-b-2 border-zinc-300 flex overflow-hidden whitespace-nowrap'>
         <motion.div initial={{ x: "0%" }} animate={{ x: '-100%' }} transition={{ ease: 'linear', repeat: Infinity, duration: 10 }} className='flex'>
           <h1 className="text-[22vw] leading-none tracking-tighter font-bold uppercase pb-4 pr-20">We are ochi</h1>
-          <h1 className="text-[22vw] leading-none tracking-tighter font-bebas font-bold uppercase m-0 p-0 pr-20">We are ochi</h1>
+          <h1 className="text-[22vw] leading-none tracking-tighter font-bold uppercase m-0 p-0 pr-20">We are ochi</h1>
         </motion.div>
       </div>
     </div>

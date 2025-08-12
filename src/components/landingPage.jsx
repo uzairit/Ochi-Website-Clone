@@ -13,7 +13,7 @@ function LandingPage() {
                 initial={{ width: 0 }} animate={{ width: "8vw" }} transition={{ ease: [0.76, 0, 0.24, 1], duration: 1 }} className='w-[8vw] bg-[url(https://ochi.design/wp-content/uploads/2022/04/content-image01.jpg)] bg-cover mt-[0.7vw] ml-[0.5vw] h-[5vw] rounded-md'>
               </motion.div>)}
               <h1 className="uppercase text-[7vw]
-                leading-[.65] tracking-tighter font-bebas font-bold">{item}</h1>
+                leading-[.65] tracking-tighter font-bold">{item}</h1>
             </div>
           </div>
         ))
